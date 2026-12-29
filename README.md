@@ -1,6 +1,6 @@
 # Tacca
 
-Turn the MacBook notch into something useful: music, calendar, files, a mirror and your shortcuts, one hover away.
+Turn the MacBook notch into something useful: music, calendar, files, a mirror, shortcuts and a timer, one hover away.
 
 ![Tacca open, showing music and calendar](preview.png)
 
@@ -13,6 +13,9 @@ Turn the MacBook notch into something useful: music, calendar, files, a mirror a
 - **Files**: drop files on the notch to keep them handy or send them with AirDrop.
 - **Mirror**: a quick camera check before a call. The camera turns on only when you ask.
 - **Shortcuts**: run your macOS shortcuts.
+- **Timer**: set it in the panel and watch it count down beside the closed notch.
+- **Event reminders**: a few minutes before an event, with one click to join Meet, Zoom, Teams, Webex and other calls.
+- **Bluetooth**: shows the device that just connected and, when macOS provides it, its battery level.
 - **Volume and brightness** indicators in the notch.
 - Seven languages, custom colors and trackpad gestures.
 
@@ -35,17 +38,18 @@ macOS asks for each one, and you can say no:
 | Permission | Used for |
 |---|---|
 | Automation | Reading and controlling Spotify and Music |
-| Calendar | Showing your events |
+| Calendar | Showing your events and reminders |
 | Camera | The mirror |
-| Accessibility | Replacing the macOS volume and brightness indicators (optional) |
+| Bluetooth | Noticing when a device connects |
+| Accessibility | Replacing the macOS volume and brightness indicators, and hiding the macOS headphone notice on macOS 26 or earlier (optional) |
 
-Tacca has no account and no tracking. It goes online only to load album covers from Spotify.
+Tacca has no account and no tracking. It goes online only to load album covers from Spotify; links open in your browser only when you click them.
 
 ---
 
 ## Italiano
 
-Tacca trasforma il notch del MacBook in uno spazio utile: musica, calendario, file, specchio e comandi rapidi.
+Tacca trasforma il notch del MacBook in uno spazio utile: musica, calendario, file, specchio, comandi rapidi e timer. Mostra anche volume, luminosità, dispositivi Bluetooth appena collegati e gli impegni in arrivo.
 
 **Requisiti**: macOS 14 o successivo. Sui Mac senza notch ne mostra uno simulato. La versione per Mac Intel non è ancora stata provata.
 
@@ -56,6 +60,8 @@ Tacca trasforma il notch del MacBook in uno spazio utile: musica, calendario, fi
 3. Vai in Impostazioni di Sistema › Privacy e sicurezza, scorri in basso e premi **Apri comunque**.
 
 Fallo solo se ti fidi di chi ti ha dato l'app.
+
+**Permessi**: macOS li chiede uno per uno (automazione, calendario, fotocamera, Bluetooth, Accessibilità) e puoi rifiutarli. Tacca non ha account e non ti traccia: va online solo per le copertine di Spotify.
 
 **Lingua**: Tacca parte in inglese. Per cambiarla, apri il pannello, premi l'ingranaggio e scegli **Italiano** in **Language**.
 
