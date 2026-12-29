@@ -1,0 +1,65 @@
+# Tacca
+
+Turn the MacBook notch into something useful: music, calendar, files, a mirror and your shortcuts, one hover away.
+
+![Tacca open, showing music and calendar](preview.png)
+
+**[Download Tacca.zip](../../releases/latest)** · [Istruzioni in italiano](#italiano)
+
+## What it does
+
+- **Music**: shows and controls the song playing in Spotify or Apple Music. Drag the ring to move through the song.
+- **Calendar**: your week at a glance, including Google calendars added to macOS.
+- **Files**: drop files on the notch to keep them handy or send them with AirDrop.
+- **Mirror**: a quick camera check before a call. The camera turns on only when you ask.
+- **Shortcuts**: run your macOS shortcuts.
+- **Volume and brightness** indicators in the notch.
+- Seven languages, custom colors and trackpad gestures.
+
+## Requirements
+
+macOS 14 or later. Macs without a notch get a simulated one. The Intel version has not been tested yet.
+
+## Install
+
+1. Download `Tacca.zip`, open it and move **Tacca** to Applications.
+2. Open it. macOS will block it, because the app is not notarized by Apple.
+3. Go to System Settings › Privacy & Security, scroll down and click **Open Anyway**.
+
+Only do this if you trust where the app came from.
+
+## Permissions
+
+macOS asks for each one, and you can say no:
+
+| Permission | Used for |
+|---|---|
+| Automation | Reading and controlling Spotify and Music |
+| Calendar | Showing your events |
+| Camera | The mirror |
+| Accessibility | Replacing the macOS volume and brightness indicators (optional) |
+
+Tacca has no account and no tracking. It goes online only to load album covers from Spotify.
+
+---
+
+## Italiano
+
+Tacca trasforma il notch del MacBook in uno spazio utile: musica, calendario, file, specchio e comandi rapidi.
+
+**Requisiti**: macOS 14 o successivo. Sui Mac senza notch ne mostra uno simulato. La versione per Mac Intel non è ancora stata provata.
+
+**Installazione**
+
+1. Scarica `Tacca.zip` dalla [pagina dei download](../../releases/latest), aprilo e sposta **Tacca** in Applicazioni.
+2. Aprila. macOS la bloccherà, perché non è autenticata da Apple.
+3. Vai in Impostazioni di Sistema › Privacy e sicurezza, scorri in basso e premi **Apri comunque**.
+
+Fallo solo se ti fidi di chi ti ha dato l'app.
+
+**Lingua**: Tacca parte in inglese. Per cambiarla, apri il pannello, premi l'ingranaggio e scegli **Italiano** in **Language**.
+
+---
+
+© 2026 paoloeatpasta. All rights reserved. You may use Tacca for free; please do not modify or redistribute it.
+Tutti i diritti riservati. Puoi usare Tacca gratuitamente, ma non modificarla o ridistribuirla.
