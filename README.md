@@ -43,7 +43,9 @@ macOS asks for each one, and you can say no:
 | Bluetooth | Noticing when a device connects |
 | Accessibility | Replacing the macOS volume and brightness indicators, and hiding the macOS headphone notice on macOS 26 or earlier (optional) |
 
-Tacca has no account and no tracking. It goes online only to load album covers from Spotify; links open in your browser only when you click them.
+Without Accessibility you will see both the macOS indicators and Tacca’s. Tacca offers to turn this on at first launch, and you can change it later in Settings.
+
+Tacca has no account and no tracking. It goes online only to load album covers from Spotify and, once a day, to ask GitHub whether there is a new version. You can turn that check off in Settings. Links open in your browser only when you click them.
 
 ---
 
@@ -61,7 +63,7 @@ Tacca trasforma il notch del MacBook in uno spazio utile: musica, calendario, fi
 
 Fallo solo se ti fidi di chi ti ha dato l'app.
 
-**Permessi**: macOS li chiede uno per uno (automazione, calendario, fotocamera, Bluetooth, Accessibilità) e puoi rifiutarli. Tacca non ha account e non ti traccia: va online solo per le copertine di Spotify.
+**Permessi**: macOS li chiede uno per uno (automazione, calendario, fotocamera, Bluetooth, Accessibilità) e puoi rifiutarli. Senza Accessibilità vedrai sia gli indicatori di macOS sia quelli di Tacca: al primo avvio Tacca propone di attivarla. Tacca non ha account e non ti traccia: va online solo per le copertine di Spotify e, una volta al giorno, per chiedere a GitHub se c’è una versione nuova. Puoi spegnere questo controllo nelle impostazioni.
 
 **Lingua**: Tacca parte in inglese. Per cambiarla, apri il pannello, premi l'ingranaggio e scegli **Italiano** in **Language**.
 
