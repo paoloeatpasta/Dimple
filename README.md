@@ -10,13 +10,13 @@ Turn the MacBook notch into something useful: music, calendar, files, a mirror, 
 
 - **Music**: shows and controls the song playing in Spotify or Apple Music. Drag the ring to move through the song.
 - **Calendar**: your week at a glance, including Google calendars added to macOS.
-- **Files**: drop files on the notch to keep them handy or send them with AirDrop.
+- **Files**: drop files on the notch to keep them handy or send them with AirDrop. An icon beside the closed notch reminds you they are there.
 - **Mirror**: a quick camera check before a call. The camera turns on only when you ask.
 - **Shortcuts**: run your macOS shortcuts.
 - **Timer**: set it in the panel and watch it count down beside the closed notch.
 - **Event reminders**: a few minutes before an event, with one click to join Meet, Zoom, Teams, Webex and other calls.
 - **Bluetooth**: shows the device that just connected and, when macOS provides it, its battery level.
-- **Volume and brightness** indicators in the notch.
+- **Volume and brightness** indicators in the notch, with the macOS volume sound (optional).
 - Seven languages, custom colors and trackpad gestures.
 
 ## Requirements
